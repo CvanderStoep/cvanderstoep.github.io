@@ -210,6 +210,7 @@
   <script>
     /* bezoekers tellen: alleen op GitHub Pages, anoniem en zonder cookies (GoatCounter) */
     if (/\.github\.io$/.test(location.hostname)) {
+      window.goatcounter = { path: location.pathname }; // zonder wat er achter het vraagteken staat
       const g = document.createElement('script');
       g.async = true;
       g.src = 'https://gc.zgo.at/count.js';
