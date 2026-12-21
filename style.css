@@ -8,18 +8,7 @@
   --accent-soft: #e9cbb6;
   --serif: "Fraunces", Georgia, "Times New Roman", serif;
   --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --paper: #1b1916;
-    --paper-2: #24211d;
-    --ink: #efe8dc;
-    --ink-soft: #a89f92;
-    --line: #3a352e;
-    --accent: #e08a5f;
-    --accent-soft: #4a3024;
-  }
+  color-scheme: light;
 }
 
 * { box-sizing: border-box; }
@@ -121,11 +110,6 @@ h1 {
 }
 .btn:hover { transform: translateY(-2px); }
 .btn.ghost { background: transparent; color: var(--paper); border-color: rgba(255, 255, 255, .35); }
-@media (prefers-color-scheme: dark) {
-  .contact { background: var(--paper-2); color: var(--ink); }
-  .btn.ghost { color: var(--ink); border-color: var(--line); }
-}
-
 /* Section titles */
 .section-title {
   display: flex; align-items: baseline; gap: 18px;
