@@ -205,16 +205,15 @@ h1 {
 .art-graph .g2 { stroke: #e8453c; }
 
 .art-ball { background: #dcecf7; }
-.art-ball svg, .art-harbour svg { width: 100%; height: 100%; display: block; }
+.art-ball svg { width: 100%; height: 100%; display: block; }
 .art-ball .w1 { fill: #78bdec; }
 .art-ball .w2 { fill: #2b7fcf; opacity: .86; }
 .art-ball .w3 { fill: #134f9b; }
 .art-ball .ball circle { fill: #f6f1e7; }
 .art-ball .ball path { fill: #d9402b; }
 
-.art-harbour { background: #00507f; }
-.art-harbour .wave { fill: none; stroke: #3fa3cf; stroke-width: 5; }
-.art-harbour .quay { fill: #b3b7ba; }
+.art-harbour { background: #dcecf7; }
+.art-harbour img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
 /* Vijf kaarten: drie boven, twee brede eronder */
 @media (min-width: 1020px) {
